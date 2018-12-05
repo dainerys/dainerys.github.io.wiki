@@ -1,1 +1,0 @@
-![Prueba prueba](https://letrasqueves.files.wordpress.com/2018/01/alberto-guerra-ingobernable-03_gallery_a.jpg?w=390&h=218)
