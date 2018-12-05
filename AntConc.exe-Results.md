@@ -1,1 +1,1 @@
-![Mentions to Castro in 2006](https://letrasqueves.files.wordpress.com/2018/12/all-mentions-to-castro-2006.jpg?w=680)
+![](https://letrasqueves.files.wordpress.com/2018/12/all-mentions-to-castro-2007.jpg?w=680)![Mentions to Castro in 2006](https://letrasqueves.files.wordpress.com/2018/12/all-mentions-to-castro-2006.jpg?w=680)
